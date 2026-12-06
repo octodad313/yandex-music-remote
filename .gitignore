@@ -1,0 +1,25 @@
+# Локальное окружение и секреты
+.venv/
+auth.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Логи и временные файлы
+*.log
+remote_url.txt
+cloudflared.exe
+
+# Редакторы и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

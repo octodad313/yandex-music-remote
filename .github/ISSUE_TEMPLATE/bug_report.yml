@@ -1,0 +1,75 @@
+name: Bug report
+description: Сообщить об ошибке в пульте Яндекс Музыки
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за отчёт! Не прикладывайте `auth.json`, IP-адреса, имена устройств и другие личные данные.
+        Уязвимости не публикуйте здесь — используйте приватные Security Advisories репозитория (см. `SECURITY.md`).
+
+  - type: input
+    id: windows
+    attributes:
+      label: Версия Windows
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+
+  - type: input
+    id: python
+    attributes:
+      label: Версия Python
+      description: Вывод команды `python --version`
+      placeholder: "Python 3.12.7"
+    validations:
+      required: true
+
+  - type: input
+    id: connection
+    attributes:
+      label: Как подключаетесь
+      placeholder: "Домашняя Wi-Fi / Tailscale / localhost"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      description: Что вы нажали и в каком порядке
+      placeholder: |
+        1. Запустил start.bat
+        2. Открыл адрес на телефоне
+        3. Нажал «Следующий трек»
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое и фактическое поведение
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Логи и ошибки
+      description: Текст из окна сервера и консоли браузера. Уберите личные данные.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверки
+      options:
+        - label: Я использую последнюю версию из main
+          required: true
+        - label: Я удалил из отчёта PIN, IP-адреса и другие личные данные
+          required: true
+        - label: Это не проблема безопасности
+          required: true

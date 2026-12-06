@@ -1,0 +1,21 @@
+{
+  "name": "Пульт Яндекс Музыки",
+  "short_name": "Пульт Музыки",
+  "description": "Управление Яндекс Музыкой на компьютере с телефона по Wi-Fi.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08080a",
+  "theme_color": "#08080a",
+  "categories": ["utilities", "music"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

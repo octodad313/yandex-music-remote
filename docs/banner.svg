@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Пульт Яндекс Музыки</title>
+  <desc id="bannerDesc">Управление плеером на компьютере с телефона по Wi-Fi или через Tailscale.</desc>
+  <defs>
+    <radialGradient id="glowYellow" cx="260" cy="70" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd23f" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffd23f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="1010" cy="330" r="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#765cff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#765cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#ffc400"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd23f"/>
+      <stop offset="0.55" stop-color="#ff9f43"/>
+      <stop offset="1" stop-color="#ff5d5d"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="418" rx="34" fill="#08080a" stroke="#26262c" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="418" rx="34" fill="url(#glowYellow)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="34" fill="url(#glowViolet)"/>
+
+  <g transform="translate(78 130)">
+    <rect width="144" height="144" rx="38" fill="url(#brand)"/>
+    <path d="M53 36c0-9 9.8-14.6 17.5-10l55.3 34.3c7.5 4.6 7.5 15.4 0 20l-55.3 34.3C62.8 119.2 53 113.6 53 104.6V36z" fill="#0b0b0d"/>
+  </g>
+
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="264" y="123" fill="#ffd23f" font-size="15" font-weight="700" letter-spacing="3.2">WINDOWS · SMTC · PWA</text>
+    <text x="262" y="190" fill="#f5f5f7" font-size="50" font-weight="700" letter-spacing="-1.2">Пульт Яндекс Музыки</text>
+    <text x="264" y="234" fill="#a1a1aa" font-size="23">Управление плеером на ПК с телефона</text>
+
+    <g transform="translate(264 264)" font-size="15" fill="#c9c9d1">
+      <rect width="84" height="38" rx="19" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="19" y="24">Wi-Fi</text>
+      <rect x="96" width="130" height="38" rx="19" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="114" y="24">Tailscale</text>
+      <rect x="238" width="98" height="38" rx="19" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="255" y="24">Python</text>
+    </g>
+
+    <text x="264" y="350" fill="#6f6f78" font-size="15">Локальный сервер · без облака · MIT</text>
+  </g>
+
+  <g>
+    <rect x="900" y="35" width="220" height="350" rx="38" fill="#131317" stroke="#303038" stroke-width="2"/>
+    <rect x="910" y="45" width="200" height="330" rx="28" fill="#0b0b0e"/>
+    <rect x="985" y="53" width="50" height="6" rx="3" fill="#2a2a30"/>
+
+    <rect x="930" y="74" width="160" height="160" rx="20" fill="url(#cover)"/>
+    <circle cx="1010" cy="154" r="38" fill="#0b0b0d" fill-opacity="0.16"/>
+    <path d="M1004 129v33.5a11 11 0 1 0 4 8.5v-28h12v-9h-16z" fill="#0b0b0d"/>
+
+    <rect x="930" y="250" width="126" height="9" rx="4.5" fill="#55555f"/>
+    <rect x="930" y="267" width="84" height="7" rx="3.5" fill="#35353d"/>
+
+    <g transform="translate(930 296)">
+      <circle cx="22" cy="22" r="17" fill="#1d1d23" stroke="#303038"/>
+      <path d="M18 16h3v12h-3zm5 6 7 6V16z" fill="#c9c9d1"/>
+      <circle cx="80" cy="22" r="24" fill="#ffd23f"/>
+      <path d="M73 12.5c0-3.2 3.5-5.2 6.2-3.6l20 12.4a4.2 4.2 0 0 1 0 7.2l-20 12.4c-2.7 1.6-6.2-.4-6.2-3.6V12.5z" fill="#0b0b0d"/>
+      <circle cx="138" cy="22" r="17" fill="#1d1d23" stroke="#303038"/>
+      <path d="M134 16v12l8-6zm10 0h3v12h-3z" fill="#c9c9d1"/>
+    </g>
+
+    <rect x="930" y="354" width="160" height="4" rx="2" fill="#26262c"/>
+    <rect x="930" y="354" width="98" height="4" rx="2" fill="#ffd23f"/>
+  </g>
+</svg>

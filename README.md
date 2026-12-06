@@ -9,6 +9,7 @@
   </p>
 
   <p>
+    <a href="https://github.com/octodad313/yandex-music-remote/actions/workflows/ci.yml"><img src="https://github.com/octodad313/yandex-music-remote/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10/11">
     <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
     <img src="https://img.shields.io/badge/license-MIT-2ea44f" alt="MIT">
@@ -49,7 +50,13 @@ Python из Microsoft Store иногда создаёт только заглу�
 
 ## Быстрый старт
 
-1. Скачайте репозиторий (ZIP или `git clone`) в любую папку.
+1. Склонируйте репозиторий или скачайте ZIP:
+
+   ```bat
+   git clone https://github.com/octodad313/yandex-music-remote.git
+   cd yandex-music-remote
+   ```
+
 2. Дважды щёлкните **`start.bat`**.
 3. При первом запуске скрипт создаст `.venv` и установит зависимости — это может занять несколько минут.
 4. Когда сервер запустится, в окне появятся адреса вида `http://192.168.1.10:8765/`, а на компьютере откроется страница пульта.
